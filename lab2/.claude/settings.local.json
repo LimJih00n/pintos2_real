@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make:*)",
+      "Bash(pintos:*)",
+      "Bash(../../utils/pintos:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 30 ../../utils/pintos:*)",
+      "Bash(timeout 5 make tests/threads/alarm-single.result)",
+      "Bash(timeout:*)",
+      "WebSearch",
+      "WebFetch(domain:web.stanford.edu)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

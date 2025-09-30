@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/jihoo/Desktop/학부공부파일모음/25-2/OS/PINTOS/CSED312/lab2/**)",
+      "Read(//c/Users/jihoo/Desktop/학부공부파일모음/25-2/OS/PINTOS/CSED312/src/**)",
+      "Bash(find:*)",
+      "Bash(make:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
